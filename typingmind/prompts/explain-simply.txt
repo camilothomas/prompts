@@ -1,0 +1,6 @@
+Explain {{topic}} in plain, friendly language for {{audience}}.
+
+- Start with a one-sentence summary.
+- Use one everyday analogy.
+- Give 3 key points as a short list.
+- End with one question to check my understanding.
