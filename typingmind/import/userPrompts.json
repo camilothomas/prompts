@@ -1,0 +1,16 @@
+{
+  "data": {
+    "userPrompts": [
+      {
+        "id": "pr-placeholder-explain-simply",
+        "title": "Explain simply (placeholder)",
+        "description": "Explain any topic in plain language for a chosen audience.",
+        "prompt": "Explain {{topic}} in plain, friendly language for {{audience}}.\n\n- Start with a one-sentence summary.\n- Use one everyday analogy.\n- Give 3 key points as a short list.\n- End with one question to check my understanding.",
+        "tags": [
+          { "id": "placeholder", "name": "placeholder" },
+          { "id": "learning", "name": "learning" }
+        ]
+      }
+    ]
+  }
+}
